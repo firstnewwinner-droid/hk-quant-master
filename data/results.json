@@ -1,23 +1,33 @@
 {
-  "last_updated": "2026-12-18 07:28 UTC",
+  "last_updated": "2026-12-18 15:58 UTC",
   "market_status": "BEAR",
-  "hsi_price": 21977.51,
-  "hsi_ma200": 24674.27,
+  "hsi_price": 22006.64,
+  "hsi_ma200": 24674.42,
   "signals": [
     {
-      "symbol": "0267.HK",
-      "price": 12.78,
-      "change_pct": 2.08,
-      "ma20": 12.28,
-      "ma60": 12.52,
-      "ma200": 12.48,
+      "symbol": "1177.HK",
+      "price": 6.2,
+      "change_pct": 2.31,
+      "ma20": 5.85,
+      "ma60": 5.51,
+      "ma200": 5.39,
       "score": 9,
       "signal": "BUY"
     },
     {
+      "symbol": "0267.HK",
+      "price": 12.74,
+      "change_pct": 1.76,
+      "ma20": 12.28,
+      "ma60": 12.52,
+      "ma200": 12.48,
+      "score": 8,
+      "signal": "BUY"
+    },
+    {
       "symbol": "0291.HK",
-      "price": 23.82,
-      "change_pct": 1.36,
+      "price": 23.78,
+      "change_pct": 1.19,
       "ma20": 22.02,
       "ma60": 20.49,
       "ma200": 22.61,
@@ -25,39 +35,29 @@
       "signal": "BUY"
     },
     {
-      "symbol": "1177.HK",
-      "price": 6.16,
-      "change_pct": 1.65,
-      "ma20": 5.85,
-      "ma60": 5.51,
-      "ma200": 5.39,
+      "symbol": "2269.HK",
+      "price": 47.76,
+      "change_pct": 1.83,
+      "ma20": 44.93,
+      "ma60": 47.74,
+      "ma200": 41.11,
       "score": 8,
       "signal": "BUY"
     },
     {
       "symbol": "2382.HK",
-      "price": 66.4,
-      "change_pct": 0.45,
-      "ma20": 64.26,
-      "ma60": 63.06,
+      "price": 66.7,
+      "change_pct": 0.91,
+      "ma20": 64.28,
+      "ma60": 63.07,
       "ma200": 63.48,
       "score": 8,
       "signal": "BUY"
     },
     {
-      "symbol": "1398.HK",
-      "price": 7.66,
-      "change_pct": 1.73,
-      "ma20": 7.64,
-      "ma60": 7.68,
-      "ma200": 7.21,
-      "score": 6,
-      "signal": "BUY"
-    },
-    {
       "symbol": "2020.HK",
-      "price": 78.65,
-      "change_pct": 0.25,
+      "price": 78.6,
+      "change_pct": 0.19,
       "ma20": 81.32,
       "ma60": 77.54,
       "ma200": 76.68,
@@ -65,19 +65,9 @@
       "signal": "BUY"
     },
     {
-      "symbol": "2269.HK",
-      "price": 47.52,
-      "change_pct": 1.32,
-      "ma20": 44.92,
-      "ma60": 47.73,
-      "ma200": 41.11,
-      "score": 6,
-      "signal": "BUY"
-    },
-    {
       "symbol": "1044.HK",
-      "price": 21.88,
-      "change_pct": 0.64,
+      "price": 21.92,
+      "change_pct": 0.83,
       "ma20": 21.43,
       "ma60": 20.84,
       "ma200": 23.54,
@@ -85,9 +75,19 @@
       "signal": "WATCH"
     },
     {
+      "symbol": "3328.HK",
+      "price": 8.32,
+      "change_pct": 2.02,
+      "ma20": 8.5,
+      "ma60": 8.52,
+      "ma200": 7.66,
+      "score": 5,
+      "signal": "WATCH"
+    },
+    {
       "symbol": "6862.HK",
-      "price": 10.18,
-      "change_pct": 1.6,
+      "price": 10.19,
+      "change_pct": 1.7,
       "ma20": 9.81,
       "ma60": 9.64,
       "ma200": 11.91,
@@ -96,28 +96,38 @@
     },
     {
       "symbol": "0823.HK",
-      "price": 38.8,
-      "change_pct": 0.36,
-      "ma20": 39.54,
+      "price": 38.72,
+      "change_pct": 0.16,
+      "ma20": 39.53,
       "ma60": 39.1,
       "ma200": 38.59,
       "score": 4,
       "signal": "WATCH"
     },
     {
-      "symbol": "3328.HK",
-      "price": 8.28,
-      "change_pct": 1.59,
-      "ma20": 8.5,
-      "ma60": 8.52,
-      "ma200": 7.66,
+      "symbol": "1038.HK",
+      "price": 69.3,
+      "change_pct": 0.07,
+      "ma20": 71.8,
+      "ma60": 69.74,
+      "ma200": 65.13,
+      "score": 4,
+      "signal": "WATCH"
+    },
+    {
+      "symbol": "1398.HK",
+      "price": 7.64,
+      "change_pct": 1.53,
+      "ma20": 7.64,
+      "ma60": 7.68,
+      "ma200": 7.21,
       "score": 4,
       "signal": "WATCH"
     },
     {
       "symbol": "3988.HK",
-      "price": 5.79,
-      "change_pct": 1.14,
+      "price": 5.78,
+      "change_pct": 0.96,
       "ma20": 5.89,
       "ma60": 6.03,
       "ma200": 5.47,
@@ -125,5 +135,5 @@
       "signal": "WATCH"
     }
   ],
-  "total": 12
+  "total": 13
 }
